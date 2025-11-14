@@ -1,0 +1,18 @@
+[90m= [39m[34;4mIlluminate\Foundation\Bus\PendingDispatch[39;24m {#5321
+    #[33mjob[39m: [34;4mApp\Jobs\TestRedisJob[39;24m {#5320
+      +[1mjob[22m: [36mnull[39m,
+      +[1mconnection[22m: [36mnull[39m,
+      +[1mqueue[22m: [36mnull[39m,
+      +[1mmessageGroup[22m: [36mnull[39m,
+      +[1mdeduplicator[22m: [36mnull[39m,
+      +[1mdelay[22m: [36mnull[39m,
+      +[1mafterCommit[22m: [36mnull[39m,
+      +[1mmiddleware[22m: [],
+      +[1mchained[22m: [],
+      +[1mchainConnection[22m: [36mnull[39m,
+      +[1mchainQueue[22m: [36mnull[39m,
+      +[1mchainCatchCallbacks[22m: [36mnull[39m,
+    },
+    #[33mafterResponse[39m: [36mfalse[39m,
+  }
+
